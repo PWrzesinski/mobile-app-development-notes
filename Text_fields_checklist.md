@@ -1,0 +1,27 @@
+# Text fields checklist #
+
+- [ ] Clear and descriptive label
+- [ ] Placeholder text
+- [ ] Input validation
+- [ ] Accessibility
+- [ ] Autocorrect
+- [ ] Text capitalization
+- [ ] The right keyboard type for the expected input (e.g., email, number, etc.)
+- [ ] Error message for invalid input
+- [ ] Support for multiline input if necessary
+- [ ] Next/Done button and proper focus management
+- [ ] Copy/paste - support or hide options
+- [ ] Undo/redo
+- [ ] Auto-fill
+- [ ] Password input
+- [ ] Internationalization (e.g., right-to-left text)
+- [ ] Input masks
+- [ ] Character limits
+- [ ] Ellipsis or other handling for long input
+- [ ] Clear button
+- [ ] Prefix/suffix icons
+- [ ] Disabled state
+- [ ] Read-only state
+- [ ] Focus state
+- [ ] Selection handling and editing at random positions
+- [ ] Support for physical (Bluetooth) keyboards
